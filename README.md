@@ -80,6 +80,6 @@ This project is an exploratory analysis, not a production credit scoring model. 
 Some columns in this dataset are coded categories rather than true continuous variables, so they should be interpreted carefully when used in statistical summaries or visualizations.
 
 ## Credits
-Dataset source: German Credit Risk dataset on Kaggle and related German Credit documentation.
+Dataset source: [German Credit Risk dataset on Kaggle](https://www.kaggle.com/datasets/mpwolke/cusersmarildownloadsgermancsv) and related German Credit documentation. 
 
 A commonly cited source for the original dataset is: Hofmann, H. (1994). *Statlog (German Credit Data)*, UCI Machine Learning Repository.
